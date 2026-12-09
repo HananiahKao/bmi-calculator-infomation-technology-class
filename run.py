@@ -3,7 +3,7 @@ from calculate import calculate_bmi
 height_cm = int(input("Enter your height in cm:"))
 weight = int(input("Enter your weight in kg:"))
 
-bmi = calculate_bmi(height_cm/100, weight)
+bmi = calculate_bmi(weight, height_cm/100)
 print(f"Your BMI value is {bmi}.")
 
 print("Based on the Health Promotion Administration, Ministry of Health and Welfare, your BMI value is in the category of 「", end="")
